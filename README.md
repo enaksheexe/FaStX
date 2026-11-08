@@ -158,4 +158,4 @@ Accepts a raw image file, executes OpenCV normalization, and returns strict LaTe
 
 ## License
 
-MIT License. Built and maintained by [Enaksheexe].
+MIT License. Built and maintained by [Enakshee Mondal].
