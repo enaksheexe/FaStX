@@ -1,4 +1,5 @@
 # FastX (Deterministic Optical LaTeX Transcriber)
+https://fast-x-pink.vercel.app
 
 I built **FaStX** to solve a recurring friction point in technical workflows: transcribing handwritten equations, derivations, and matrices from whiteboards or notebooks into compilable LaTeX without dealing with conversational AI filler.
 
